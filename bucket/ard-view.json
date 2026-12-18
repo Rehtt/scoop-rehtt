@@ -1,12 +1,12 @@
 {
-    "version": "0.0.8",
+    "version": "0.0.9",
     "description": "Apple Screen Sharing client for Windows.",
     "homepage": "https://github.com/Rehtt/ARD-View",
     "license": "MIT",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Rehtt/ARD-View/releases/download/v0.0.8/ARD-Viewer-v0.0.8-windows-amd64.zip",
-            "hash": "1e70e1c6ae3e5b0bfd533d2b233ab7722b801d5414ed031e4f8a5822d6547eea"
+            "url": "https://github.com/Rehtt/ARD-View/releases/download/v0.0.9/ARD-Viewer-v0.0.9-windows-amd64.zip",
+            "hash": "3f22e7f83976d504aa05bf23ab062b40d2eebd60f0312b3a6b3988bb694c72ea"
         }
     },
     "bin": [
